@@ -1,0 +1,19 @@
+{
+  "pages": [
+    { "path": "pages/login/login", "style": { "navigationBarTitleText": "登录" } },
+    { "path": "pages/profile/profile", "style": { "navigationBarTitleText": "完善资料" } },
+    { "path": "pages/pending/pending", "style": { "navigationBarTitleText": "审核中" } },
+    { "path": "pages/home/home", "style": { "navigationBarTitleText": "首页" } },
+    { "path": "pages/detail/article", "style": { "navigationBarTitleText": "详情" } },
+    { "path": "pages/learning/learning", "style": { "navigationBarTitleText": "学习平台" } },
+    { "path": "pages/personal-center/index", "style": { "navigationBarTitleText": "个人中心" } },
+    { "path": "pages/message-center/index", "style": { "navigationBarTitleText": "消息中心" } },
+    { "path": "pages/points-center/index", "style": { "navigationBarTitleText": "积分中心" } }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "安全自主管理",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  }
+}
